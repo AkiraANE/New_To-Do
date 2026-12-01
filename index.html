@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lista de Tarefas</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1><i class="fa-solid fa-list-check"></i> Lista de Tarefas</h1>
+      <p id="counter" class="counter">0 tarefas</p>
+    </header>
+
+    <form id="todo-form" class="todo-form" autocomplete="off">
+      <input type="text" id="todo-input" placeholder="O que você precisa fazer?" required maxlength="120">
+      <button type="submit" class="btn-add" aria-label="Adicionar tarefa"><i class="fa-solid fa-plus"></i></button>
+    </form>
+
+    <form id="edit-form" class="todo-form hide" autocomplete="off">
+      <input type="text" id="edit-input" placeholder="Edite a tarefa" required maxlength="120">
+      <button type="submit" class="btn-add" aria-label="Salvar edição"><i class="fa-solid fa-check"></i></button>
+      <button type="button" id="cancel-edit-btn" class="btn-cancel" aria-label="Cancelar edição"><i class="fa-solid fa-xmark"></i></button>
+    </form>
+
+    <section class="toolbar">
+      <div class="search-box">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" id="search-input" placeholder="Buscar tarefa...">
+      </div>
+      <select id="filter-select" aria-label="Filtrar tarefas">
+        <option value="all">Todas</option>
+        <option value="done">Feitas</option>
+        <option value="todo">A fazer</option>
+      </select>
+    </section>
+
+    <ul id="todo-list" class="todo-list"></ul>
+    <p id="empty-msg" class="empty hide">Nenhuma tarefa encontrada.</p>
+  </main>
+
+  <script src="js/scripts.js"></script>
+</body>
+</html>
